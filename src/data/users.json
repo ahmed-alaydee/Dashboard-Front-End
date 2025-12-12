@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "name": "John Anderson",
+    "email": "john.anderson@example.com",
+    "role": "Admin",
+    "status": "Active",
+    "avatar": "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=200",
+    "phone": "+1 (555) 123-4567",
+    "joinedDate": "2023-01-15",
+    "lastActive": "2024-11-18",
+    "propertiesManaged": 12
+  },
+  {
+    "id": "2",
+    "name": "Sarah Mitchell",
+    "email": "sarah.mitchell@example.com",
+    "role": "Agent",
+    "status": "Active",
+    "avatar": "https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=200",
+    "phone": "+1 (555) 234-5678",
+    "joinedDate": "2023-03-22",
+    "lastActive": "2024-11-17",
+    "propertiesManaged": 8
+  },
+  {
+    "id": "3",
+    "name": "Michael Chen",
+    "email": "michael.chen@example.com",
+    "role": "Agent",
+    "status": "Active",
+    "avatar": "https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=200",
+    "phone": "+1 (555) 345-6789",
+    "joinedDate": "2023-05-10",
+    "lastActive": "2024-11-18",
+    "propertiesManaged": 15
+  },
+  {
+    "id": "4",
+    "name": "Emily Rodriguez",
+    "email": "emily.rodriguez@example.com",
+    "role": "Customer",
+    "status": "Active",
+    "avatar": "https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=200",
+    "phone": "+1 (555) 456-7890",
+    "joinedDate": "2023-07-05",
+    "lastActive": "2024-11-16",
+    "propertiesManaged": 0
+  },
+  {
+    "id": "5",
+    "name": "David Thompson",
+    "email": "david.thompson@example.com",
+    "role": "Customer",
+    "status": "Active",
+    "avatar": "https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&w=200",
+    "phone": "+1 (555) 567-8901",
+    "joinedDate": "2023-08-20",
+    "lastActive": "2024-11-15",
+    "propertiesManaged": 0
+  },
+  {
+    "id": "6",
+    "name": "Lisa Wang",
+    "email": "lisa.wang@example.com",
+    "role": "Agent",
+    "status": "Inactive",
+    "avatar": "https://images.pexels.com/photos/1130626/pexels-photo-1130626.jpeg?auto=compress&cs=tinysrgb&w=200",
+    "phone": "+1 (555) 678-9012",
+    "joinedDate": "2023-02-14",
+    "lastActive": "2024-10-01",
+    "propertiesManaged": 6
+  }
+]

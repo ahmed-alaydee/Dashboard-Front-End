@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "type": "property_viewed",
+    "user": "John Anderson",
+    "description": "Viewed Luxury Villa in Beverly Hills",
+    "timestamp": "2024-11-18T10:30:00",
+    "icon": "eye"
+  },
+  {
+    "id": "2",
+    "type": "property_listed",
+    "user": "Sarah Mitchell",
+    "description": "Listed new property: Modern Downtown Apartment",
+    "timestamp": "2024-11-18T09:15:00",
+    "icon": "home"
+  },
+  {
+    "id": "3",
+    "type": "user_registered",
+    "user": "Emily Rodriguez",
+    "description": "New user registered",
+    "timestamp": "2024-11-18T08:45:00",
+    "icon": "user-plus"
+  },
+  {
+    "id": "4",
+    "type": "message_received",
+    "user": "Michael Chen",
+    "description": "Sent inquiry about Beachfront Condo",
+    "timestamp": "2024-11-17T16:20:00",
+    "icon": "message-square"
+  },
+  {
+    "id": "5",
+    "type": "property_sold",
+    "user": "David Thompson",
+    "description": "Purchased Suburban Family Home",
+    "timestamp": "2024-11-17T14:00:00",
+    "icon": "check-circle"
+  },
+  {
+    "id": "6",
+    "type": "property_updated",
+    "user": "Sarah Mitchell",
+    "description": "Updated price for Historic Townhouse",
+    "timestamp": "2024-11-17T11:30:00",
+    "icon": "edit"
+  }
+]
